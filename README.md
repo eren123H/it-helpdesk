@@ -216,6 +216,7 @@ This can be used for content such as:
 
 The application includes an in-app notification system.
 Notifications help users and IT staff follow relevant changes in the ticket management process.
+Email notifications are also sent via SMTP: the IT team is notified when a new ticket is created, and the requester is notified when their ticket is resolved.
 
 ## ⭐ CSAT — Customer Satisfaction
 
@@ -339,7 +340,6 @@ Working on the project allowed me to combine software development with the IT su
 ## 🔮 Future Improvements
 
 Possible future improvements include:
-- Email notifications
 - Advanced analytics dashboards
 - Additional reporting capabilities
 - Improved automated testing
